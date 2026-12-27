@@ -1,11 +1,5 @@
 [
  {
-  "date": "2026-09-13",
-  "downloads": 87,
-  "stars": 6,
-  "forks": 1
- },
- {
   "date": "2026-09-16",
   "downloads": 96,
   "stars": 6,
@@ -536,6 +530,12 @@
  {
   "date": "2026-12-26",
   "downloads": 586,
+  "stars": 12,
+  "forks": 3
+ },
+ {
+  "date": "2026-12-27",
+  "downloads": 587,
   "stars": 12,
   "forks": 3
  }
